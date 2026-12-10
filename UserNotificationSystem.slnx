@@ -1,0 +1,13 @@
+<Solution>
+  <Folder Name="/Aspire/">
+    <Project Path="Aspire/UserNotificationSystem.AppHost/UserNotificationSystem.AppHost.csproj" />
+  </Folder>
+  <Folder Name="/src/">
+    <Project Path="src/UserNotificationSystem.Application/UserNotificationSystem.Application.csproj" />
+    <Project Path="src/UserNotificationSystem.Domain/UserNotificationSystem.Domain.csproj" />
+    <Project Path="src/UserNotificationSystem.Functions/UserNotificationSystem.Functions.csproj" />
+    <Project Path="src/UserNotificationSystem.Tests/UserNotificationSystem.Tests.csproj" />
+    <Project Path="src/UserNotificationSystem.Infrastructure/UserNotificationSystem.Infrastructure.csproj" />
+  </Folder>
+</Solution>
+
